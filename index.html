@@ -2,81 +2,71 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" href="/favicon.ico" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      Rupam Datta | Senior Staff Software Engineer | Frontend Architecture
-    </title>
-    
+
+    <!-- Set the saved theme before first paint (no light/dark flash) -->
+    <script>
+      try {
+        var t =
+          localStorage.getItem('theme') ||
+          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+
+    <title>Rupam Datta | Senior Staff Software Engineer | Frontend Architecture</title>
     <meta
       name="description"
       content="Senior Staff Software Engineer with 18+ years of experience building scalable frontend systems using React, Angular, and TypeScript. Specialised in frontend architecture, design systems, and data-intensive enterprise applications."
     />
-    
-    <meta name="theme-color" content="#0f172a" />
-    
-    <meta
-      property="og:title"
-      content="Rupam Datta | Senior Staff Software Engineer"
-    />
-    
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)" />
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Fonts -->
+    <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:site_name" content="Rupam Datta" />
+    <meta property="og:title" content="Rupam Datta | Senior Staff Software Engineer" />
     <meta
       property="og:description"
       content="Frontend architecture, scalable UI systems, design systems, and enterprise frontend engineering across complex data platforms."
     />
-    
-    <meta
-      property="og:image"
-      content="https://www.rupamdatta.com/preview.png"
-    />
-    
-    <meta
-      property="og:url"
-      content="https://www.rupamdatta.com"
-    />
-    
-    <meta
-      property="og:type"
-      content="website"
-    />
-    
-    <meta
-      name="twitter:card"
-      content="summary_large_image"
-    />
-    
-    <meta
-      name="twitter:title"
-      content="Rupam Datta | Senior Staff Software Engineer"
-    />
-    
+    <meta property="og:image" content="https://www.rupamdatta.com/preview.png" />
+    <meta property="og:url" content="https://www.rupamdatta.com" />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rupam Datta | Senior Staff Software Engineer" />
     <meta
       name="twitter:description"
       content="Frontend architecture, scalable UI systems, and enterprise frontend engineering with React, Angular, and TypeScript."
     />
-    
-    <meta
-      name="twitter:image"
-      content="https://www.rupamdatta.com/preview.png"
-    />
-    
+    <meta name="twitter:image" content="https://www.rupamdatta.com/preview.png" />
+
     <link rel="canonical" href="https://www.rupamdatta.com/" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-    <!-- Google tag (gtag.js) -->
+
+    <!-- Google tag (gtag.js): ID comes from VITE_GA_ID at build time -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=%VITE_GA_ID%"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag() {
+        dataLayer.push(arguments);
+      }
       gtag('js', new Date());
-
-      gtag('config', 'G-HHW576X0PY');
+      gtag('config', '%VITE_GA_ID%');
     </script>
+
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -107,6 +97,10 @@
           "Web Development"
         ]
       }
-      </script>
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
