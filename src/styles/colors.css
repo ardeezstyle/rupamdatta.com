@@ -3,25 +3,35 @@
 ========================= */
 
 :root {
-  --color-bg: #fff;
-  --color-surface: #fafafa;
-  --color-text: #111;
-  --color-muted: #555;
-  --color-border: #e5e5e5;
-  --color-accent: #111;
-  --hover: rgb(0 0 0 / 6%);
+  color-scheme: light;
+
+  --color-bg: #fbfbfa;
+  --color-surface: #fff;
+  --color-border: #e4e7ec;
+  --color-text: #131e32;
+  --color-muted: #5b6678;
+  --color-accent: #0f9d8a; /* fills, icons */
+  --color-accent-text: #0b7a6b; /* text, links */
+  --color-accent-soft: #e6f7f4;
+  --color-button-bg: #131e32;
+  --color-button-text: #fbfbfa;
 }
 
 /* =========================
-     Dark Theme
-  ========================= */
+   Dark Theme
+========================= */
 
 [data-theme='dark'] {
-  --color-bg: #0f172a;
-  --color-surface: #1e293b;
-  --color-text: #f1f5f9;
-  --color-muted: #94a3b8;
-  --color-border: #334155;
-  --color-accent: #fff;
-  --hover: rgb(255 255 255 / 8%);
+  color-scheme: dark;
+
+  --color-bg: #0b1220;
+  --color-surface: #111a2e;
+  --color-border: #22304a;
+  --color-text: #e8ecf3;
+  --color-muted: #97a3b8;
+  --color-accent: #2dd4bf;
+  --color-accent-text: #2dd4bf;
+  --color-accent-soft: #0f2a2e;
+  --color-button-bg: #2dd4bf;
+  --color-button-text: #0b1220;
 }
